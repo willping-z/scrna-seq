@@ -1,0 +1,16 @@
+name: scrna-mouse
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.12
+  - pip
+  - jupyter
+  - pip:
+      - "scanpy[leiden]>=1.10"
+      - anndata>=0.10
+      - matplotlib
+      - seaborn
+      - scikit-image
+      - scrublet
+      - tqdm
+      - harmonypy

@@ -1,0 +1,14 @@
+{
+  "name": "spleen",
+  "n_obs": 3435,
+  "n_vars": 2000,
+  "n_clusters": 12,
+  "cell_types": {
+    "B": 2433,
+    "T": 578,
+    "myeloid": 236,
+    "plasma": 89,
+    "NK": 83,
+    "erythroid": 16
+  }
+}

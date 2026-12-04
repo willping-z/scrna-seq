@@ -1,0 +1,13 @@
+{
+  "name": "brain",
+  "n_obs": 889,
+  "n_vars": 2000,
+  "n_clusters": 7,
+  "cell_types": {
+    "excitatory": 486,
+    "progenitor": 226,
+    "inhibitory": 157,
+    "glia_opc": 11,
+    "cycling": 9
+  }
+}

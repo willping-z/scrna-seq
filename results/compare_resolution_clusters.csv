@@ -1,0 +1,9 @@
+dataset,key,n_clusters
+brain,leiden_0.2,7
+brain,leiden_0.4,11
+brain,leiden_0.6,13
+brain,leiden_0.8,15
+spleen,leiden_0.2,8
+spleen,leiden_0.4,12
+spleen,leiden_0.6,17
+spleen,leiden_0.8,18
