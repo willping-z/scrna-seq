@@ -3,7 +3,7 @@
 | 项目 | 内容 |
 |------|------|
 | 报告编号 | SCRNA-MOUSE-2026-1204-DEMO |
-| 报告类型 | 技术交付 Demo（学习/展示用） |
+| 报告类型 | 技术交付 Demo |
 | 分析对象 | 小鼠脑（10x neuron_1k_v3）+ 小鼠脾脏（Tabula Muris Droplet） |
 | 分析平台 | Scanpy / AnnData；作业调度 SLURM（`cpu` 分区） |
 | 报告日期 | 2026-12-04 |
@@ -190,7 +190,7 @@ B 细胞相关簇可见 `Cd74`、`Cd79a`、MHC-II 基因高等经典信号（见
 |--------|------|----------|
 | P0 | 人工复核注释 + 固化 `cluster→cell_type` 映射表 | 可对外的注释版 h5ad |
 | P1 | 补全脾第二通道 / 多样本，评估批次效应 | 整合策略评估报告 |
-| P2 | 人类 PBMC（10x）复用本流程 | 跨物种方法迁移案例 |
+| P2 | 人类单细胞数据 | 仓库正在更新 |
 | P3 | 条件 DE（需生物学重复）+ 通路富集 | 机制解读章节 |
 
 ---
@@ -204,12 +204,12 @@ B 细胞相关簇可见 `Cd74`、`Cd79a`、MHC-II 基因高等经典信号（见
 | 图件 | `figures/` | QC / UMAP / marker / DE / PAGA / 对比 |
 | 表格与摘要 | `results/*.csv`、`*_summary.json` | marker、DE、簇统计 |
 | 分析对象 | `results/*_annotated.h5ad` | 本地生成，默认不进 Git |
-| 学习文档 | `LEARNING.md`、`notebooks/` | 培训/交接用 |
+| 说明文档 | `LEARNING.md`、`notebooks/` | 流程说明 |
 
 **复现命令（集群）：**
 
 ```bash
-cd scRNA-mouse-learn
+# 在项目根目录
 source .venv/bin/activate
 bash scripts/slurm/submit_all.sh
 ```

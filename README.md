@@ -1,8 +1,8 @@
-# scRNA-mouse-learn
+# scrna-seq
 
-小鼠单细胞 RNA-seq **进阶学习项目**：并行跑通 **10x 胚胎脑** 与 **Tabula Muris 脾脏**，覆盖 QC → Scrublet → 归一化/HVG → PCA/UMAP → Leiden → marker → 注释 → 簇间 DE → PAGA。
+单细胞 RNA-seq 分析项目。当前已完成小鼠脑（10x）与脾脏（Tabula Muris Droplet）：QC → Scrublet → 归一化/HVG → PCA/UMAP → Leiden → marker → 注释 → 簇间 DE → PAGA。
 
-适合第一次系统学习 Scanpy / AnnData 工作流。人类数据（如 PBMC 3k）留作下一阶段。
+人类单细胞数据正在更新。
 
 ## 数据集
 
@@ -20,7 +20,6 @@ python scripts/download_data.py --dataset both
 ## 环境
 
 ```bash
-cd scRNA-mouse-learn
 python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
@@ -39,7 +38,6 @@ conda activate scrna-mouse
 本机登录节点只负责装环境与 `sbatch`；下载与分析在 `cpu` 分区计算节点跑。
 
 ```bash
-cd scRNA-mouse-learn
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 
@@ -70,17 +68,11 @@ python scripts/run_spleen.py
 python scripts/run_compare.py
 ```
 
-## 学习路径（边跑边学）
+## 文档
 
-1. 读 [`LEARNING.md`](LEARNING.md) 概念总览  
-2. 打开 notebooks（推荐顺序）：
-   - `notebooks/00_setup_and_download.ipynb`
-   - `notebooks/01_mouse_brain_pipeline.ipynb`
-   - `notebooks/02_mouse_spleen_pipeline.ipynb`
-   - `notebooks/03_compare_brain_vs_spleen.ipynb`
-3. 查 marker：[`docs/markers_mouse.md`](docs/markers_mouse.md)
-
-每个 notebook 按 **做什么 → 为什么 → 参数怎么选 → 看图怎么判** 讲解，章节末有「带走的 3 点」。
+- 流程说明：[`LEARNING.md`](LEARNING.md)
+- Notebooks：`notebooks/00`–`03`（下载、脑、脾、对照）
+- Marker 表：[`docs/markers_mouse.md`](docs/markers_mouse.md)
 
 ## 输出
 
@@ -96,16 +88,16 @@ Download → Load AnnData → QC → Scrublet → Normalize+HVG
   → Cluster DE → PAGA → Export
 ```
 
-两套数据均为**单样本**，本仓库**不做跨组织批次整合**（避免把脑和脾强行混成一个图谱）。多样本整合留到人类阶段。
+两套数据均为单样本，未做跨组织批次整合。
 
 ## 报告与简历素材
 
 - 图文报告：[`reports/小鼠scRNA分析报告_Demo_v1.docx`](reports/小鼠scRNA分析报告_Demo_v1.docx)
 - 简历项目经历（可直接粘贴）：[`reports/简历项目经历_小鼠单细胞.md`](reports/简历项目经历_小鼠单细胞.md)
 
-## Next（人类）
+## 更新
 
-推荐下一站：10x PBMC 3k / 10k，练习多样本或条件对比 + Harmony/BBKNN。
+人类单细胞数据正在更新。
 
 ## License / 数据归属
 
