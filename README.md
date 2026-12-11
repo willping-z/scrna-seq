@@ -98,6 +98,11 @@ Download → Load AnnData → QC → Scrublet → Normalize+HVG
 
 两套数据均为**单样本**，本仓库**不做跨组织批次整合**（避免把脑和脾强行混成一个图谱）。多样本整合留到人类阶段。
 
+## 报告与简历素材
+
+- 图文报告：[`reports/小鼠scRNA分析报告_Demo_v1.docx`](reports/小鼠scRNA分析报告_Demo_v1.docx)
+- 简历项目经历（可直接粘贴）：[`reports/简历项目经历_小鼠单细胞.md`](reports/简历项目经历_小鼠单细胞.md)
+
 ## Next（人类）
 
 推荐下一站：10x PBMC 3k / 10k，练习多样本或条件对比 + Harmony/BBKNN。
