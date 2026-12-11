@@ -93,7 +93,7 @@ Download → Load AnnData → QC → Scrublet → Normalize+HVG
 ## 报告与简历素材
 
 - 图文报告：[`reports/小鼠scRNA分析报告_Demo_v1.docx`](reports/小鼠scRNA分析报告_Demo_v1.docx)
-- 简历项目经历（可直接粘贴）：[`reports/简历项目经历_小鼠单细胞.md`](reports/简历项目经历_小鼠单细胞.md)
+- 简历项目经历（可直接粘贴）：[`reports/简历项目经历_scrna-seq.md`](reports/简历项目经历_scrna-seq.md)
 
 ## 更新
 
